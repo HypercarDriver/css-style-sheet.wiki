@@ -2,4 +2,6 @@ Welcome to the css-style-sheet wiki! Here you can see all the cool things my CSS
 
 # awk888style.css
 
-For right now please go .
+For right now please go [here](https://www.codecademy.com/awk888/codebits/atbOlu/edit).
+
+_- Thanks awk888_
